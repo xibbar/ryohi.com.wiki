@@ -1,1 +1,1 @@
-Welcome to the ryohiseisan wiki!
+wikiはメモ書きを残している感じです。
